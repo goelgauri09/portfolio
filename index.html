@@ -2,44 +2,67 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <header>
-        <h1>Welcome to My Website!</h1>
-        <p>Exploring the world of technology</p>
+        <h1>Gauri Goel</h1>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <h2 id="about">About Me</h2>
+    <p>Hello! I am a Computer Science student.
+    I am interested in technology and web development.</p>
 
-    <section id="home">
-        <h2>Home</h2>
-        <p>Hello! Welcome to my first HTML and CSS website.</p>
-        <button>Explore More</button>
-    </section>
+    <button onclick="showInfo()">Know More</button>
+    <p id="info"></p>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am a student learning web development.
-        I love technology, creativity and coding!</p>
-    </section>
+    <h2 id="education">Education</h2>
+    <p>B.Tech in Computer Science</p>
+    <p>Senior Secondary Education</p>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: example@gmail.com</p>
-    </section>
+    <h2 id="skills">Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>C++</li>
+        <li>Communication</li>
+    </ul>
 
-    <footer>
-        <p>© 2026 My First Website</p>
-    </footer>
+    <h2 id="projects">Projects</h2>
+    <h3>Portfolio Website</h3>
+    <p>A website to display my information.</p>
 
+    <h3>Calculator</h3>
+    <p>A simple calculator project.</p>
+
+    <h3>Student Record System</h3>
+    <p>A project to store student details.</p>
+
+    <h2 id="contact">Contact Me</h2>
+
+    <form id="myForm">
+        <label>Name:</label>
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label>
+        <input type="text" id="email"><br><br>
+
+        <label>Message:</label>
+        <textarea id="message"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="result"></p>
+
+    <script src="script.js"></script>
 </body>
 </html>
-
